@@ -1,0 +1,78 @@
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+env/
+.venv/
+
+# =====================
+# Python cache
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.iml
+
+# =====================
+# Testing / Coverage
+# =====================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =====================
+# Alembic (IMPORTANT)
+# =====================
+alembic/versions/__pycache__/
+alembic/__pycache__/
+
+# ⚠️ (DO NOT IGNORE migrations folder itself)
+# only ignore cache, NOT migrations scripts
+
+# =====================
+# Database files (if any local sqlite used)
+# =====================
+*.db
+*.sqlite3
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# mypy / type checking
+# =====================
+.mypy_cache/
+
+# =====================
+# Node (if frontend added later)
+# =====================
+node_modules/
+
+# =====================
+# logs / temp files
+# =====================
+tmp/
+temp/
