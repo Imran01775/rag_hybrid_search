@@ -1,15 +1,7 @@
-﻿from openai import OpenAI
+from openai import OpenAI
 
 class LLMService:
-    def retrive_llm_service_response(question:str,context:str):
-        prompt = f"""
-        Answer only use this context
-        Context :
-        {context}
-        Question:
-        {question}
-        """
-        
+    def retrive_llm_service_response(generate_prompt: str):
         client = OpenAI(
             
             base_url="https://api.groq.com/openai/v1"
@@ -20,7 +12,7 @@ class LLMService:
             messages = [
                 {
                     "role" : "user",
-                    "content" : prompt
+                    "content" : generate_prompt
                 }
             ]
         )

@@ -1,0 +1,6 @@
+fastapi==0.137.0
+openai==2.41.1
+pgvector==0.4.2
+pydantic==2.13.4
+sentence_transformers==5.5.1
+SQLAlchemy==2.0.50

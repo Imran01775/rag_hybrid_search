@@ -1,4 +1,4 @@
-﻿from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session
 
 from app.models.chat_model import Chat
 from app.rag.embedding_service import create_embedding

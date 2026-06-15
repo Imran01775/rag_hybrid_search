@@ -1,4 +1,4 @@
-﻿from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session
 from app.repositories.chat_repository import ChatRepository
 from app.schemas.chat_schema import ChatCreate
 

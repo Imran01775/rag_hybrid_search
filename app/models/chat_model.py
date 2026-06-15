@@ -1,4 +1,4 @@
-﻿from sqlalchemy import Integer, Column, String, ForeignKey
+from sqlalchemy import Integer, Column, String, ForeignKey
 from pgvector.sqlalchemy import Vector
 
 from app.core.database import Base
